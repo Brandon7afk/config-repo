@@ -41,3 +41,4 @@ Todos los servicios están configurados como Resource Servers con:
 - **Gateway**: `http://localhost:8082`
 
 ¡Todos los servicios estarán conectados y funcionando en localhost!
+
